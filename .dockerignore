@@ -1,0 +1,6 @@
+.git
+build
+nbproject
+src
+test
+*.md
